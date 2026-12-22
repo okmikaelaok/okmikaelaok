@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd6e8,50:e2d4ff,100:c8f0e6&height=210&section=header&text=Hei,%20I'm%20Mikaela&fontSize=50&fontColor=6b5280&animation=fadeIn&fontAlignY=38&" alt="Hei, I'm Mikaela" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&duration=3200&pause=900&color=D48BB5&center=true&vCenter=true&width=560&lines=Human-centered+design+%2B+software+engineering;Writing+my+MSc+thesis+in+human-AI+interaction;Building+the+tools+I+wish+existed" alt="Typing intro" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd6e8,50:e2d4ff,100:c8f0e6&height=180&section=header&text=Hei,%20I'm%20Mikaela&fontSize=50&fontColor=6b5280&animation=fadeIn&fontAlignY=38&" alt="Hei, I'm Mikaela" width="100%" /><br />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&duration=3200&pause=900&color=D48BB5&center=true&vCenter=true&width=560&height=30&lines=Human-centered+design+%2B+software+engineering;Writing+my+MSc+thesis+in+human-AI+interaction;Building+things+for+fun" alt="Typing intro" />
 
 <p align="center">⋆ ˚｡⋆ ✿ ⋆｡˚ ⋆ ⋆ ˚｡⋆ ✿ ⋆｡˚ ⋆ ⋆ ˚｡⋆ ✿ ⋆｡˚ ⋆</p>
 
@@ -16,7 +15,7 @@
         <h3>Creative Computing</h3>
       </td>
       <td width="50%" align="center" valign="top">
-        <img src="https://img.shields.io/badge/MSc-Tampere University, Fi-e2d4ff?style=for-the-badge&labelColor=6b5280" alt="MSc in progress" />
+        <img src="https://img.shields.io/badge/MSc-TUNI,%20FI-e2d4ff?style=for-the-badge&labelColor=6b5280" alt="MSc in progress at Tampere University, Finland" />
         <h3>Human-Technology Interaction</h3>
       </td>
     </tr>
@@ -51,6 +50,7 @@
   <img src="https://img.shields.io/badge/Web-fff3b0?style=for-the-badge" alt="Web" />
   <img src="https://img.shields.io/badge/Mobile-ffd6e8?style=for-the-badge" alt="Mobile" />
   <img src="https://img.shields.io/badge/Native-e2d4ff?style=for-the-badge" alt="Native" />
+  <img src="https://img.shields.io/badge/GAMES-c8f0e6?style=for-the-badge" alt="Games" />
 </p>
 
 <div align="center">
@@ -92,6 +92,8 @@
       <p>Bulk-manage and delete your ChatGPT and Gemini chats, because selecting them one by one is painful.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-fff3b0?style=flat-square&logo=javascript&logoColor=6b5280" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/TypeScript-e2d4ff?style=flat-square&logo=typescript&logoColor=6b5280" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/React-ffd6e8?style=flat-square&logo=react&logoColor=6b5280" alt="React" />
         <img src="https://img.shields.io/badge/Browser_extension-c8f0e6?style=flat-square&logo=googlechrome&logoColor=6b5280" alt="Browser extension" />
       </p>
     </td>
@@ -102,6 +104,7 @@
         <img src="https://img.shields.io/badge/Python-fff3b0?style=flat-square&logo=python&logoColor=6b5280" alt="Python" />
         <img src="https://img.shields.io/badge/C%23-ffd6e8?style=flat-square&logo=dotnet&logoColor=6b5280" alt="C#" />
         <img src="https://img.shields.io/badge/yt--dlp-e2d4ff?style=flat-square" alt="yt-dlp" />
+        <img src="https://img.shields.io/badge/JavaScript-fff3b0?style=flat-square&logo=javascript&logoColor=6b5280" alt="JavaScript" />
       </p>
     </td>
   </tr>
@@ -112,7 +115,18 @@
       <p>
         <img src="https://img.shields.io/badge/C%23-ffd6e8?style=flat-square&logo=dotnet&logoColor=6b5280" alt="C#" />
         <img src="https://img.shields.io/badge/Unity-e2d4ff?style=flat-square&logo=unity&logoColor=6b5280" alt="Unity" />
+        <img src="https://img.shields.io/badge/gRPC-c8f0e6?style=flat-square" alt="gRPC" />
         <img src="https://img.shields.io/badge/Python-fff3b0?style=flat-square&logo=python&logoColor=6b5280" alt="Python" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/okmikaelaok/realtime-webcam-mocap">realtime-webcam-mocap</a></h4>
+      <p>Wave at your webcam and watch a 3D avatar copy your body, hand and finger movements live in your browser!</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-e2d4ff?style=flat-square&logo=typescript&logoColor=6b5280" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Three.js-c8f0e6?style=flat-square&logo=threedotjs&logoColor=6b5280" alt="Three.js" />
+        <img src="https://img.shields.io/badge/React_Three_Fiber-ffd6e8?style=flat-square&logo=react&logoColor=6b5280" alt="React Three Fiber" />
+        <img src="https://img.shields.io/badge/MediaPipe_Tasks_Vision-fff3b0?style=flat-square" alt="MediaPipe Tasks Vision" />
       </p>
     </td>
   </tr>
