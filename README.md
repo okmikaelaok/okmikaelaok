@@ -88,6 +88,14 @@
 <table>
   <tr>
     <td width="33%" valign="top">
+      <h4><a href="https://github.com/okmikaelaok/desktop-dancing-pets">desktop-dancing-pets</a></h4>
+      <p>I wanted a music visualizer but accidentally created a pet rave on my Windows taskbar. Pick a pet and it dances to your music!</p>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-ffd6e8?style=flat-square&logo=dotnet&logoColor=6b5280" alt="C#" />
+        <img src="https://img.shields.io/badge/Windows_Forms-c8f0e6?style=flat-square" alt="Windows Forms" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
       <h4><a href="https://github.com/okmikaelaok/chat-sweeper">chat-sweeper</a></h4>
       <p>Bulk-manage and delete your ChatGPT and Gemini chats, because selecting them one by one is painful.</p>
       <p>
@@ -95,16 +103,6 @@
         <img src="https://img.shields.io/badge/TypeScript-e2d4ff?style=flat-square&logo=typescript&logoColor=6b5280" alt="TypeScript" />
         <img src="https://img.shields.io/badge/React-ffd6e8?style=flat-square&logo=react&logoColor=6b5280" alt="React" />
         <img src="https://img.shields.io/badge/Browser_extension-c8f0e6?style=flat-square&logo=googlechrome&logoColor=6b5280" alt="Browser extension" />
-      </p>
-    </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/okmikaelaok/local-vid">local-vid</a></h4>
-      <p>Download any online video or audio and transcripts you want, and watch movies offline!</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-fff3b0?style=flat-square&logo=python&logoColor=6b5280" alt="Python" />
-        <img src="https://img.shields.io/badge/C%23-ffd6e8?style=flat-square&logo=dotnet&logoColor=6b5280" alt="C#" />
-        <img src="https://img.shields.io/badge/yt--dlp-e2d4ff?style=flat-square" alt="yt-dlp" />
-        <img src="https://img.shields.io/badge/JavaScript-fff3b0?style=flat-square&logo=javascript&logoColor=6b5280" alt="JavaScript" />
       </p>
     </td>
   </tr>
@@ -127,6 +125,18 @@
         <img src="https://img.shields.io/badge/Three.js-c8f0e6?style=flat-square&logo=threedotjs&logoColor=6b5280" alt="Three.js" />
         <img src="https://img.shields.io/badge/React_Three_Fiber-ffd6e8?style=flat-square&logo=react&logoColor=6b5280" alt="React Three Fiber" />
         <img src="https://img.shields.io/badge/MediaPipe_Tasks_Vision-fff3b0?style=flat-square" alt="MediaPipe Tasks Vision" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/okmikaelaok/local-vid">local-vid</a></h4>
+      <p>Download any online video or audio and transcripts you want, and watch movies offline!</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-fff3b0?style=flat-square&logo=python&logoColor=6b5280" alt="Python" />
+        <img src="https://img.shields.io/badge/C%23-ffd6e8?style=flat-square&logo=dotnet&logoColor=6b5280" alt="C#" />
+        <img src="https://img.shields.io/badge/yt--dlp-e2d4ff?style=flat-square" alt="yt-dlp" />
+        <img src="https://img.shields.io/badge/JavaScript-fff3b0?style=flat-square&logo=javascript&logoColor=6b5280" alt="JavaScript" />
       </p>
     </td>
   </tr>
@@ -166,15 +176,7 @@
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
-      <h4>something about visualizing music</h4>
-      <p>just for funsies to make music listening engaging</p>
-      <p>
-        <img src="https://img.shields.io/badge/Unreal_Engine_5-e2d4ff?style=flat-square&logo=unrealengine&logoColor=6b5280" alt="Unreal Engine 5" />
-        <img src="https://img.shields.io/badge/Blender-ffe5cc?style=flat-square&logo=blender&logoColor=6b5280" alt="Blender" />
-      </p>
-    </td>
-    <td>
+    <td colspan="3">
       <sub>...and a few more little experiments on the way</sub>
     </td>
   </tr>
